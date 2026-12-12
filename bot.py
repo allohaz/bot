@@ -1,7 +1,7 @@
 import json, os, sys, time, urllib.request, uuid
 
 # ===== НАСТРОЙКИ =====
-PRICE = 50                        # цена в звёздах Telegram
+PRICE = 1                        # цена в звёздах Telegram
 FILE = "TGP_otvety_1-20.docx"     # какой файл продаём
 TITLE = "Ответы по ТГП"
 ABOUT = "Ответы к экзамену по теории государства и права"
