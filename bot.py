@@ -5,7 +5,7 @@ PRICE = 1                        # цена в звёздах Telegram
 FILE = "TGP_otvety_1-20.docx"     # какой файл продаём
 TITLE = "Ответы по ТГП"
 ABOUT = "Ответы к экзамену по теории государства и права"
-SUPPORT = "Напиши владельцу бота: @твой_ник"
+SUPPORT = "Напиши владельцу бота: @allohaz"
 # =====================
 
 os.chdir(os.path.dirname(os.path.abspath(sys.executable if getattr(sys, "frozen", False) else __file__)))
